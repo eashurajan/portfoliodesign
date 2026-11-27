@@ -22,7 +22,7 @@
           <h1 id="case-hero-title" class="case-hero__title">Mama’s Pickle</h1>
           <p class="case-hero__subtitle">South Indian Pickle Brand</p>
         </div>
-        <a href="#final-experience" class="btn btn--dark">
+        <a href="https://eashurajan.github.io/Mama-s-Pickle/" target="_blank" rel="noopener noreferrer" class="btn btn--dark">
           <span>Visit a website</span>
           <img class="btn__icon" src="../assets/icons/arrow-up-right.svg" alt="" width="20" height="20" />
         </a>
@@ -74,11 +74,60 @@
         </div>
       </div>
 
-      <div class="case-fullbleed-media">
+      <div class="case-fullbleed-media case-fullbleed-media--sequence" data-fps="8">
         <img
-          class="case-fullbleed-media__img"
-          src="../assets/images/mamas-pickle/chicken-jar-showcase.png"
+          class="case-fullbleed-media__frame is-active"
+          src="../assets/images/mamas-pickle/sequence/01-chicken.png"
           alt="Hand holding a Mama's Pickle Chicken Pickle jar"
+          loading="eager"
+        />
+        <img
+          class="case-fullbleed-media__frame"
+          src="../assets/images/mamas-pickle/sequence/02-mutton.png"
+          alt="Hand holding a Mama's Pickle Mutton Pickle jar"
+          loading="eager"
+        />
+        <img
+          class="case-fullbleed-media__frame"
+          src="../assets/images/mamas-pickle/sequence/03-fish.png"
+          alt="Hand holding a Mama's Pickle Fish Pickle jar"
+          loading="eager"
+        />
+        <img
+          class="case-fullbleed-media__frame"
+          src="../assets/images/mamas-pickle/sequence/04-prawn.png"
+          alt="Hand holding a Mama's Pickle Prawn Pickle jar"
+          loading="eager"
+        />
+        <img
+          class="case-fullbleed-media__frame"
+          src="../assets/images/mamas-pickle/sequence/05-squid.png"
+          alt="Hand holding a Mama's Pickle Squid Pickle jar"
+          loading="eager"
+        />
+        <img
+          class="case-fullbleed-media__frame"
+          src="../assets/images/mamas-pickle/sequence/06-mango.png"
+          alt="Hand holding a Mama's Pickle Mango Pickle jar"
+          loading="eager"
+        />
+        <img
+          class="case-fullbleed-media__frame"
+          src="../assets/images/mamas-pickle/sequence/07-lemon.png"
+          alt="Hand holding a Mama's Pickle Lemon Pickle jar"
+          loading="eager"
+        />
+        <img
+          class="case-fullbleed-media__frame"
+          src="../assets/images/mamas-pickle/sequence/08-garlic.png"
+          alt="Hand holding a Mama's Pickle Garlic Pickle jar"
+          loading="eager"
+        />
+        <img
+          class="case-fullbleed-media__frame"
+          src="../assets/images/mamas-pickle/sequence/09-tomato.png"
+          alt="Hand holding a Mama's Pickle Tomato Pickle jar"
+          loading="eager"
         />
       </div>
     </section>
@@ -193,20 +242,31 @@
           <p class="final-section__summary-text">
             The result is a website designed not just to showcase beautiful spaces, but to help potential customers understand, trust and take the next step with Grandeur Design.
           </p>
-          <a href="../index.html#contact" class="btn btn--dark">
+          <a href="https://eashurajan.github.io/Mama-s-Pickle/" target="_blank" rel="noopener noreferrer" class="btn btn--dark">
             <span>Visit a website</span>
             <img class="btn__icon" src="../assets/icons/arrow-up-right.svg" alt="" width="20" height="20" />
           </a>
         </div>
       </div>
 
-      <div class="case-fullbleed-media case-fullbleed-media--end">
-        <img
-          class="case-fullbleed-media__img"
-          src="../assets/images/mamas-pickle/ecommerce-final-showcase.png"
-          alt="Mama's Pickle complete range of pickle jars showcased on a kitchen counter"
+      <div class="final-showcase">
+        <iframe
+          class="final-showcase__iframe"
+          src="https://eashurajan.github.io/Mama-s-Pickle/"
+          title="Mama's Pickle live website hero preview"
+          scrolling="no"
           loading="lazy"
-        />
+        ></iframe>
+        <a
+          href="https://eashurajan.github.io/Mama-s-Pickle/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="final-showcase__link"
+          aria-label="Visit Mama's Pickle live website"
+        ></a>
+        <span class="btn btn--subtle final-showcase__cta" aria-hidden="true">
+          Visit Live Site
+        </span>
       </div>
     </section>
   </main>
@@ -218,6 +278,8 @@
   <script src="../js/animations/gsap-config.js" defer></script>
   <script src="../js/animations/scroll-animations.js" defer></script>
   <script src="../js/components/navigation.js" defer></script>
+  <script src="../js/components/image-sequence.js" defer></script>
+  <script src="../js/components/final-showcase.js" defer></script>
   <script src="../js/components/HeroPixelGrid.js" defer></script>
   <script src="../js/main.js" defer></script>
 </body>

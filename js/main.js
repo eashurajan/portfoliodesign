@@ -4,6 +4,9 @@ document.addEventListener('DOMContentLoaded', () => {
   if (typeof window.initServicesHover === 'function') window.initServicesHover(gsapEnabled);
   if (typeof window.initExperienceDial === 'function') window.initExperienceDial();
   if (typeof window.initBeforeAfterSliders === 'function') window.initBeforeAfterSliders();
+  if (typeof window.initQuestionsShowcase === 'function') window.initQuestionsShowcase();
+  if (typeof window.initImageSequences === 'function') window.initImageSequences();
+  if (typeof window.initFinalShowcase === 'function') window.initFinalShowcase();
   if (typeof window.initScrollAnimations === 'function') window.initScrollAnimations(gsapEnabled);
 
   const heroPattern = document.querySelector('.hero__pattern');

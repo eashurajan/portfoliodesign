@@ -967,9 +967,10 @@ ol {
   z-index: 2;
   flex: 1;
   width: 100%;
-  max-width: 420px;
+  max-width: calc(420px + 2 * var(--section-pad-desktop));
   min-height: 362px;
   margin: 0 auto;
+  padding: 0 32px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -1158,6 +1159,12 @@ ol {
 
 /* Tablet Breakpoint (768px) */
 @media (max-width: 768px) {
+  .hero__body {
+    max-width: calc(420px + 2 * var(--section-pad-tablet-x));
+    padding: 0 32px;
+  }
+  
+
   .hero__title {
     font-size: var(--fs-h1-tablet);
     line-height: var(--lh-h1-tablet);
@@ -1169,7 +1176,6 @@ ol {
   }
 
   .casestudy {
-    background-color: var(--color-bg-light);
     gap: 48px;
   }
 
@@ -1616,11 +1622,24 @@ ol {
   position: relative;
 }
 
-.questions-showcase__illustration img {
+.questions-showcase__illustration img,
+.questions-showcase__img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center bottom;
   display: block;
+  opacity: 0;
+  transform: scale(0.97);
+  transition: opacity 0.35s ease, transform 0.35s ease;
+  pointer-events: none;
+}
+
+.questions-showcase__img.is-active {
+  opacity: 1;
+  transform: scale(1);
 }
 
 .questions-list {
@@ -1638,7 +1657,7 @@ ol {
   width: 100%;
   background-color: var(--color-bg-white);
   border-radius: var(--radius-pill);
-  padding: 10px 14px;
+  padding: 10px 16px;
   box-shadow: var(--shadow-question-pill);
   font-family: var(--font-secondary);
   font-size: var(--fs-body-sm);
@@ -1646,11 +1665,23 @@ ol {
   line-height: 1.5;
   letter-spacing: -0.154px;
   color: rgba(0, 0, 0, 0.8);
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.35s ease, transform 0.2s ease, box-shadow 0.25s ease;
 }
 
-.questions-list__item--highlight {
+.questions-list__item:hover {
+  transform: translateY(-1px);
+}
+
+.questions-list__item:focus-visible {
+  outline: 2px solid var(--color-text-primary);
+  outline-offset: 2px;
+}
+
+.questions-list__item--highlight,
+.questions-list__item.is-active {
   background-color: var(--color-pill-highlight);
-  padding: 10px 16px;
 }
 
 /* Section 03: Audit Table Image */
@@ -1937,8 +1968,9 @@ ol {
 .final-showcase {
   position: relative;
   width: 100%;
-  aspect-ratio: 1901 / 867;
+  height: clamp(460px, 52vw, 760px);
   overflow: hidden;
+  background-color: var(--color-bg-light);
 }
 
 .final-showcase__img {
@@ -1948,12 +1980,33 @@ ol {
   display: block;
 }
 
+.final-showcase__iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  pointer-events: none;
+  overflow: hidden;
+  display: block;
+}
+
+.final-showcase__link {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: block;
+  cursor: pointer;
+}
+
 .final-showcase__cta {
   position: absolute;
   left: 50%;
   top: 50%;
   transform: translate(-50%, -50%);
-  z-index: 2;
+  z-index: 4;
+  pointer-events: none;
+  will-change: left, top;
 }
 
 /* Full-bleed Case Study Media */
@@ -1975,6 +2028,22 @@ ol {
   object-fit: cover;
   object-position: center;
   display: block;
+}
+
+.case-fullbleed-media__frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.case-fullbleed-media__frame.is-active {
+  opacity: 1;
 }
 
 /* Brand Exploration & Color Cards (Mama's Pickle Section 02) */
@@ -2314,7 +2383,7 @@ ol {
   }
 
   .final-showcase {
-    display: none;
+    height: 520px;
   }
 
   .case-fullbleed-media,

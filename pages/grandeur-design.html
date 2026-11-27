@@ -22,7 +22,7 @@
           <h1 id="case-hero-title" class="case-hero__title">Grandeur Design</h1>
           <p class="case-hero__subtitle">Architecture and Interior design firm</p>
         </div>
-        <a href="#final-experience" class="btn btn--dark">
+        <a href="https://grandeur-design.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn--dark">
           <span>Visit a website</span>
           <img class="btn__icon" src="../assets/icons/arrow-up-right.svg" alt="" width="20" height="20" />
         </a>
@@ -135,17 +135,50 @@
           <div class="questions-showcase__grid">
             <div class="questions-showcase__illustration">
               <img
-                src="../assets/images/grandeur/user-questions-illustration.png"
-                alt="Illustration of a prospective client thinking through questions"
-                loading="lazy"
+                class="questions-showcase__img is-active"
+                src="../assets/images/grandeur/question-1.png"
+                alt="Illustration of a prospective client wondering if they will understand their vision"
+                loading="eager"
+              />
+              <img
+                class="questions-showcase__img"
+                src="../assets/images/grandeur/question-2.png"
+                alt="Illustration of a prospective client evaluating quality"
+                loading="eager"
+              />
+              <img
+                class="questions-showcase__img"
+                src="../assets/images/grandeur/question-3.png"
+                alt="Illustration of a prospective client considering budget"
+                loading="eager"
+              />
+              <img
+                class="questions-showcase__img"
+                src="../assets/images/grandeur/question-4.png"
+                alt="Illustration of a prospective client checking experience"
+                loading="eager"
+              />
+              <img
+                class="questions-showcase__img"
+                src="../assets/images/grandeur/question-5.png"
+                alt="Illustration of a prospective client thinking about similar past projects"
+                loading="eager"
               />
             </div>
             <ol class="questions-list">
-              <li class="questions-list__item">Will they understand my vision?</li>
-              <li class="questions-list__item">Can I trust their quality ?</li>
-              <li class="questions-list__item">Will they fit my budget ?</li>
-              <li class="questions-list__item">Can they prove their experience?</li>
-              <li class="questions-list__item questions-list__item--highlight">
+              <li class="questions-list__item is-active" tabindex="0" role="button" aria-pressed="true">
+                Will they understand my vision?
+              </li>
+              <li class="questions-list__item" tabindex="0" role="button" aria-pressed="false">
+                Can I trust their quality ?
+              </li>
+              <li class="questions-list__item" tabindex="0" role="button" aria-pressed="false">
+                Will they fit my budget ?
+              </li>
+              <li class="questions-list__item" tabindex="0" role="button" aria-pressed="false">
+                Can they prove their experience?
+              </li>
+              <li class="questions-list__item" tabindex="0" role="button" aria-pressed="false">
                 Have they handled projects like mine before?
               </li>
             </ol>
@@ -413,7 +446,7 @@
           <p class="final-section__summary-text">
             The result is a website designed not just to showcase beautiful spaces, but to help potential customers understand, trust and take the next step with Grandeur Design.
           </p>
-          <a href="../index.html#contact" class="btn btn--dark">
+          <a href="https://grandeur-design.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn--dark">
             <span>Visit a website</span>
             <img class="btn__icon" src="../assets/icons/arrow-up-right.svg" alt="" width="20" height="20" />
           </a>
@@ -421,15 +454,23 @@
       </div>
 
       <div class="final-showcase">
-        <img
-          class="final-showcase__img"
-          src="../assets/images/grandeur/new-website-hero.png"
-          alt="Final Grandeur Design website experience"
+        <iframe
+          class="final-showcase__iframe"
+          src="https://grandeur-design.vercel.app/"
+          title="Grandeur Design live website hero preview"
+          scrolling="no"
           loading="lazy"
-        />
-        <a href="../index.html#contact" class="btn btn--subtle final-showcase__cta">
+        ></iframe>
+        <a
+          href="https://grandeur-design.vercel.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="final-showcase__link"
+          aria-label="Visit Grandeur Design live website"
+        ></a>
+        <span class="btn btn--subtle final-showcase__cta" aria-hidden="true">
           Visit Live Site
-        </a>
+        </span>
       </div>
     </section>
   </main>
@@ -442,6 +483,8 @@
   <script src="../js/animations/scroll-animations.js" defer></script>
   <script src="../js/components/navigation.js" defer></script>
   <script src="../js/components/before-after-slider.js" defer></script>
+  <script src="../js/components/questions-showcase.js" defer></script>
+  <script src="../js/components/final-showcase.js" defer></script>
   <script src="../js/components/HeroPixelGrid.js" defer></script>
   <script src="../js/main.js" defer></script>
 </body>

@@ -49,14 +49,16 @@ window.initScrollAnimations = function initScrollAnimations(gsapEnabled) {
   if (!gsapEnabled) return;
 
   // Subtle hero entrance
-  gsap.from('.hero__body > *', {
-    y: 24,
-    opacity: 0,
-    duration: 0.75,
-    stagger: 0.12,
-    ease: 'power2.out',
-    clearProps: 'transform,opacity'
-  });
+  if (document.querySelector('.hero__body > *')) {
+    gsap.from('.hero__body > *', {
+      y: 24,
+      opacity: 0,
+      duration: 0.75,
+      stagger: 0.12,
+      ease: 'power2.out',
+      clearProps: 'transform,opacity'
+    });
+  }
 
   // Scroll-triggered section reveals
   gsap.utils.toArray('.animate-section').forEach((section) => {
