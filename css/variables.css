@@ -1,0 +1,108 @@
+:root {
+  /* Colors - Brand & Surfaces */
+  --color-bg-white: #ffffff;
+  --color-bg-light: #f4f4f4;
+  --color-bg-dark: #000000;
+
+  /* Colors - Buttons */
+  --color-btn-dark-bg: #222222;
+  --color-btn-dark-border: #000000;
+  --color-btn-light-bg: #ecf3fb;
+  --color-btn-light-border: #c7ccd2;
+
+  /* Colors - Text */
+  --color-text-primary: #000000;
+  --color-text-secondary: #5b5f67;
+  --color-text-eyebrow: #292b31;
+  --color-text-white: #ffffff;
+  --color-text-dark-muted: #a1a1a1;
+
+  /* Colors - Borders & Dividers */
+  --color-border-chip: #ebebeb;
+  --color-border-dark: #535353;
+  --color-border-badge: #d6d6d6;
+  --color-divider-light: rgba(0, 0, 0, 0.12);
+  --color-divider-dark: rgba(255, 255, 255, 0.2);
+
+  /* Colors - Case Study (Grandeur Design & Mama's Pickle) */
+  --color-brand-grandeur: #0d8817;
+  --color-accent-grandeur: #f3f0ec;
+  --color-brand-mamas: #8d171d;
+  --color-accent-mamas: #fff0f0;
+  --color-pill-highlight: #b3efbd;
+  --color-btn-subtle-bg: #ecf0f4;
+  --color-btn-subtle-border: #cadaec;
+
+  /* Gradients */
+  --gradient-mynest: linear-gradient(180deg, #c0cef3 3.74%, #ec8e57 71.66%, #6a2500 108.3%);
+  --gradient-ticket: linear-gradient(180deg, #69d7ff 0%, #73b149 44.27%, #214a12 88.75%);
+
+  /* Shadows */
+  --shadow-btn-dark-inset: inset 0px 3px 4px 0px rgba(255, 255, 255, 0.32);
+  --shadow-btn-light-inset: inset 0px 3px 4px 0px rgba(0, 0, 0, 0.32);
+  --shadow-btn-subtle-inset: inset 0px 3px 4px 0px rgba(255, 255, 255, 0.69);
+  --shadow-chip: 0px 2px 15.6px 0px rgba(0, 0, 0, 0.1);
+  --shadow-question-pill: 0px 4px 16px 0px rgba(0, 0, 0, 0.1);
+  --shadow-mockup: 0px 0px 41.975px 0px rgba(0, 0, 0, 0.03);
+
+  /* Typography */
+  --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-secondary: 'Geist', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Font Sizes */
+  --fs-h1-desktop: 60px;
+  --fs-h1-tablet: 48px;
+  --fs-h1-mobile: 48px;
+  --fs-h2: 32px;
+  --fs-h2-mobile: 24px;
+  --fs-card-title: 24px;
+  --fs-section-label: 18px;
+  --fs-btn-lg: 20px;
+  --fs-body-md: 16px;
+  --fs-body-sm: 14px;
+  --fs-eyebrow: 12px;
+
+  /* Line Heights */
+  --lh-h1-desktop: 72px;
+  --lh-h1-tablet: 60px;
+  --lh-h2: 40px;
+  --lh-h2-mobile: 32px;
+  --lh-card-title: 32px;
+  --lh-section-label: 28px;
+  --lh-btn-lg: 28px;
+  --lh-body-md: 24px;
+  --lh-body-sm: 20px;
+
+  /* Letter Spacing */
+  --ls-h1-desktop: -3px;
+  --ls-h1-tablet: -2.4px;
+  --ls-h2: -0.64px;
+  --ls-h2-mobile: -0.48px;
+  --ls-section-label: -0.36px;
+  --ls-btn-lg: -0.4px;
+  --ls-body-md: -0.32px;
+  --ls-body-sm: -0.28px;
+
+  /* Spacing */
+  --section-pad-desktop: 80px;
+  --section-pad-tablet-y: 40px;
+  --section-pad-tablet-x: 32px;
+  --section-pad-mobile-y: 32px;
+  --section-pad-mobile-x: 16px;
+  --container-max-width: 1320px;
+
+  /* Border Radius */
+  --radius-pill: 100px;
+  --radius-card-lg: 32px;
+  --radius-card-md: 24px;
+  --radius-card-sm: 16px;
+  --radius-chip: 12px;
+
+  /* Transitions */
+  --transition-fast: 0.25s ease;
+
+  /* Dotted Background Pattern */
+  --dot-pattern-color: #f2f2f2;
+  --dot-pattern-radius: 1.28px;
+  --dot-pattern-size: 10.24px;
+}

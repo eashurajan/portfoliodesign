@@ -1,0 +1,423 @@
+AGENT.md — Website Development Guidelines
+1. Project Objective
+
+Develop the website by following the provided Figma design as the single source of truth.
+
+The implementation must accurately reproduce the supplied design without introducing additional design decisions, visual modifications, or unnecessary creative interpretations.
+
+Core principles
+Follow the Figma design exactly.
+Reuse existing code wherever possible.
+Create reusable components for repeated UI elements.
+Maintain a clean, organized folder structure.
+Implement responsive layouts at the specified breakpoints.
+Use the extracted design system consistently.
+Use GSAP for smooth scrolling and section/page transitions where appropriate.
+Avoid unnecessary dependencies and code duplication.
+
+Important: Do not redesign, improve, simplify, rearrange, or change any element from the original Figma design unless explicitly requested.
+
+2. Technology Stack
+
+Use only the following technologies:
+
+Technology	Purpose
+HTML5	Semantic page structure
+CSS3	Styling, layouts, responsiveness
+JavaScript (ES6+)	Interactions and functionality
+GSAP	Animations and scroll-based effects
+GSAP plugins
+
+Use the following GSAP plugins when required:
+
+GSAP Core
+ScrollTrigger
+ScrollToPlugin
+
+Use only the plugins necessary for the implementation.
+
+Avoid introducing React, Vue, Tailwind CSS, Bootstrap, or other frameworks unless explicitly requested.
+
+3. Design System
+
+Before implementing the website, inspect the provided Figma design and establish a centralized design system.
+
+All design tokens must be extracted from Figma.
+
+Do not randomly choose colors, font sizes, spacing, radii, or other visual properties.
+
+3.1 Color System
+
+Extract and document every color used in the Figma design.
+
+Organize colors according to their actual usage.
+
+Suggested token structure:
+
+css
+:root {
+  /* Brand Colors */
+  --color-primary: /* Figma value */;
+  --color-secondary: /* Figma value */;
+
+  /* Background Colors */
+  --color-background: /* Figma value */;
+  --color-surface: /* Figma value */;
+
+  /* Text Colors */
+  --color-text-primary: /* Figma value */;
+  --color-text-secondary: /* Figma value */;
+
+  /* Other Colors */
+  --color-border: /* Figma value */;
+  --color-accent: /* Figma value */;
+}
+
+
+Rules:
+
+Use exact color values from Figma.
+Preserve opacity and transparency values.
+Do not introduce additional colors.
+Reuse existing color tokens instead of repeating hardcoded values.
+Include gradients only when they exist in the design.
+3.2 Typography System
+
+Inspect the Figma typography styles and document:
+
+Font family
+Font weight
+Font size
+Line height
+Letter spacing
+Text transformation
+Text alignment
+
+Create reusable typography tokens.
+
+css
+:root {
+  /* Font Families */
+  --font-primary: /* Figma font */;
+  --font-secondary: /* Figma font, if applicable */;
+
+  /* Font Sizes */
+  --font-size-h1: /* Figma value */;
+  --font-size-h2: /* Figma value */;
+  --font-size-h3: /* Figma value */;
+  --font-size-body: /* Figma value */;
+  --font-size-small: /* Figma value */;
+
+  /* Line Heights */
+  --line-height-heading: /* Figma value */;
+  --line-height-body: /* Figma value */;
+}
+
+
+Rules:
+
+Use the exact font family from Figma.
+Maintain the original font weights and hierarchy.
+Do not substitute fonts without permission.
+Preserve text wrapping and alignment as closely as possible.
+Do not arbitrarily resize typography.
+3.3 Spacing System
+
+Extract spacing and padding values from the Figma layouts.
+
+Document the actual values used for:
+
+Section padding
+Container padding
+Element spacing
+Grid gaps
+Component spacing
+Header and footer spacing
+Content margins
+css
+:root {
+  --spacing-xs: /* Figma value */;
+  --spacing-sm: /* Figma value */;
+  --spacing-md: /* Figma value */;
+  --spacing-lg: /* Figma value */;
+  --spacing-xl: /* Figma value */;
+  --spacing-2xl: /* Figma value */;
+
+  --section-padding: /* Figma value */;
+  --container-padding: /* Figma value */;
+}
+
+
+Rules:
+
+Extract values from the actual design.
+Do not impose an arbitrary spacing scale.
+Maintain consistent spacing throughout all pages.
+Use the same spacing tokens for repeated layouts.
+3.4 Border Radius System
+
+Extract border-radius values from Figma.
+
+css
+:root {
+  --radius-small: /* Figma value */;
+  --radius-medium: /* Figma value */;
+  --radius-large: /* Figma value */;
+  --radius-card: /* Figma value */;
+  --radius-button: /* Figma value */;
+}
+
+
+Rules:
+
+Preserve the exact corner radius.
+Do not make square elements rounded or rounded elements square.
+Reuse radius tokens for consistent components.
+3.5 Additional Design Properties
+
+Also inspect and document:
+
+Border thickness and colors
+Shadows
+Image aspect ratios
+Container widths
+Grid columns
+Button dimensions
+Icon sizes
+Element alignment
+Background treatments
+
+Every property must be based on the provided Figma design.
+
+4. Responsive Design
+
+Implement responsive layouts using the following mandatory breakpoints:
+
+Breakpoint	Target
+1440px	Desktop
+768px	Tablet
+360px	Mobile
+Desktop — 1440px
+Follow the desktop Figma layout.
+Preserve container widths and section spacing.
+Maintain original typography hierarchy.
+Match image dimensions and positioning.
+Tablet — 768px
+Follow the tablet Figma layout if provided.
+Adjust layout only as required by the responsive design.
+Preserve the intended visual hierarchy.
+Avoid unnecessary changes to component appearance.
+Mobile — 360px
+Follow the mobile Figma layout if provided.
+Preserve content order and alignment.
+Match mobile typography, spacing, and image sizing.
+Prevent horizontal overflow.
+Ensure interactive elements remain usable.
+Responsive implementation rules
+css
+/* Desktop */
+@media (max-width: 1440px) {
+  /* Desktop responsive adjustments */
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  /* Tablet layout */
+}
+
+/* Mobile */
+@media (max-width: 360px) {
+  /* Mobile layout */
+}
+
+
+Use mobile-first or desktop-first CSS consistently with the existing project.
+
+Do not assume that simply shrinking desktop layouts will reproduce the intended mobile design.
+
+If a breakpoint design is not available in Figma, adapt the existing design conservatively without introducing new visual styles.
+
+5. Folder Structure and Code Organization
+
+Maintain a clean and scalable folder hierarchy.
+
+Recommended structure:
+
+text
+development/
+│
+├── AGENT.md
+│
+├── index.html
+│
+├── pages/
+│   ├── about.html
+│   ├── services.html
+│   └── contact.html
+│
+├── assets/
+│   ├── images/
+│   ├── icons/
+│   ├── fonts/
+│   └── videos/
+│
+├── css/
+│   ├── main.css
+│   ├── variables.css
+│   ├── reset.css
+│   ├── typography.css
+│   ├── layout.css
+│   │
+│   ├── components/
+│   │   ├── header.css
+│   │   ├── footer.css
+│   │   ├── buttons.css
+│   │   ├── cards.css
+│   │   └── navigation.css
+│   │
+│   └── pages/
+│       ├── home.css
+│       ├── about.css
+│       └── services.css
+│
+├── js/
+│   ├── main.js
+│   ├── components/
+│   │   ├── header.js
+│   │   ├── navigation.js
+│   │   └── footer.js
+│   │
+│   ├── animations/
+│   │   ├── gsap-config.js
+│   │   ├── scroll-animations.js
+│   │   └── page-transitions.js
+│   │
+│   └── pages/
+│       ├── home.js
+│       ├── about.js
+│       └── services.js
+│
+└── README.md
+
+
+This is the recommended hierarchy. Adapt it to the existing project rather than unnecessarily moving or recreating existing files.
+
+6. Component Reusability
+
+Identify repeated UI elements and implement them as reusable components.
+
+Examples:
+
+Header
+Navigation
+Footer
+Buttons
+Cards
+Section headings
+Breadcrumbs
+Repeated content blocks
+Image containers
+Component rules
+Before creating a component, inspect the existing codebase.
+Reuse existing components whenever possible.
+Avoid duplicate HTML, CSS, and JavaScript.
+Keep component styles isolated and maintainable.
+Use consistent class naming.
+Ensure reusable components work across all relevant pages.
+Keep page-specific styles inside their respective page stylesheets.
+
+Use semantic HTML elements wherever appropriate.
+
+Example:
+
+HTML
+<header class="header">
+  <nav class="navigation">
+    <!-- Reusable navigation -->
+  </nav>
+</header>
+
+7. GSAP Animation Guidelines
+
+Use GSAP for smooth section transitions, scroll-based animations, and page transitions across the website.
+
+Animations must complement the Figma design without changing its visual appearance.
+
+Required animation capabilities
+Smooth section reveal
+Scroll-triggered animations
+Section-to-section transitions
+Page transitions
+Image reveal animations
+Text reveal animations, where shown or appropriate
+Subtle entrance animations
+Example implementation
+javascript
+gsap.registerPlugin(ScrollTrigger);
+
+gsap.utils.toArray(".animate-section").forEach((section) => {
+  gsap.fromTo(
+    section,
+    {
+      y: 30,
+      opacity: 0
+    },
+    {
+      y: 0,
+      opacity: 1,
+      duration: 0.8,
+      ease: "power2.out",
+      scrollTrigger: {
+        trigger: section,
+        start: "top 85%",
+        once: true
+      }
+    }
+  );
+});
+
+Animation rules
+Keep animations smooth and performant.
+Avoid excessive movement or distracting effects.
+Do not animate every element unnecessarily.
+Avoid animations that interfere with reading.
+Prevent layout shifts during animation.
+Clean up ScrollTrigger instances when required.
+Respect prefers-reduced-motion.
+Do not introduce parallax, pinned sections, or complex transitions unless supported by the design or explicitly requested.
+
+Use GSAP animations consistently across pages.
+
+8. Code Reuse and Development Standards
+
+Follow these development standards:
+
+HTML
+Use semantic HTML5.
+Maintain proper heading hierarchy.
+Use accessible markup.
+Avoid unnecessary wrapper elements.
+Keep page structure readable.
+CSS
+Use centralized CSS variables.
+Avoid repetitive styles.
+Use Flexbox and Grid where appropriate.
+Avoid unnecessary !important.
+Maintain consistent naming conventions.
+Keep responsive styles organized.
+Avoid conflicting global styles.
+JavaScript
+Use modern JavaScript syntax.
+Separate functionality into logical modules.
+Avoid unnecessary global variables.
+Reuse common functions.
+Keep animation logic separate from general functionality.
+Avoid duplicate event listeners.
+General
+Inspect the existing code before modifying it.
+Preserve working functionality.
+Do not delete existing code without a clear reason.
+Do not introduce unnecessary dependencies.
+Keep code readable and maintainable.
+Do not create duplicate components or files.
+9. Figma-to-Code Implementation

@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eashurajan — Product Designer &amp; Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/main.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header__inner">
+      <nav class="header__nav" aria-label="Primary navigation">
+        <a href="#work" class="header__link">Work</a>
+        <a href="#services" class="header__link">Services</a>
+      </nav>
+
+      <button
+        type="button"
+        id="menu-toggle"
+        class="header__menu-btn"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+      >
+        <img src="./assets/icons/menu-icon.svg" alt="" width="20" height="20" />
+      </button>
+
+      <a href="#contact" class="btn btn--dark">Book a Call</a>
+    </div>
+  </header>
+
+  <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
+    <a href="#work" class="mobile-drawer__link">Work</a>
+    <a href="#casestudies" class="mobile-drawer__link">Case Studies</a>
+    <a href="#services" class="mobile-drawer__link">Services</a>
+    <a href="#about" class="mobile-drawer__link">About me</a>
+    <a href="#experience" class="mobile-drawer__link">Work Experience</a>
+  </nav>
+
+  <main class="main-content">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__body">
+        <div class="hero__text">
+          <h1 id="hero-title" class="hero__title">I’m Eashurajan</h1>
+          <p class="hero__desc">
+            A <span class="text-highlight">Product Designer</span> with
+            <span class="text-highlight">3.8 years of experience</span> designing meaningful digital
+            experiences, from marketing websites to complex
+            <span class="text-highlight">SaaS products across e-commerce, fintech, CRM, and HRMS.</span>
+            I also bring my designs to life through self-taught web development.
+          </p>
+        </div>
+        <a href="#contact" class="btn btn--dark">Hire for Webdesign</a>
+      </div>
+      <div class="hero__pattern dot-grid-pattern" aria-hidden="true"></div>
+    </section>
+
+    <!-- Selected Work Section -->
+    <section id="work" class="section section--light selected-work animate-section" aria-labelledby="selected-work-title">
+      <div class="section-header">
+        <h2 id="selected-work-title" class="section-header__title">Selected Work</h2>
+        <div class="section-header__line" aria-hidden="true"></div>
+      </div>
+
+      <div class="work-list">
+        <!-- Work 1: Grandeur Design -->
+        <article class="work-card animate-card">
+          <div class="work-card__content">
+            <span class="work-card__eyebrow">Work 1- Interior Design</span>
+            <div class="work-card__text-group">
+              <h3 class="work-card__title">Grandeur Design</h3>
+              <p class="work-card__desc">
+                Turning an experienced interior design firm into a website that builds trust and attracts better enquiries.
+              </p>
+            </div>
+            <a href="./pages/grandeur-design.html" class="btn btn--dark">
+              <span>View Work</span>
+              <img class="btn__icon" src="./assets/icons/arrow-up-right.svg" alt="" width="20" height="20" />
+            </a>
+          </div>
+          <div class="work-card__visual">
+            <img class="work-card__bg-blur" src="./assets/images/grandeur-bg.png" alt="Grandeur Design interior showcase background" />
+            <div class="work-card__grid-lines" aria-hidden="true">
+              <span class="work-card__grid-v1"></span>
+              <span class="work-card__grid-v2"></span>
+            </div>
+            <div class="work-card__logo-box">
+              <img class="work-card__logo-grandeur" src="./assets/icons/grandeur-logo.svg" alt="Grandeur Design logo" width="100" height="100" />
+            </div>
+          </div>
+        </article>
+
+        <!-- Work 2: Mama's Pickle -->
+        <article class="work-card animate-card">
+          <div class="work-card__content">
+            <span class="work-card__eyebrow">Work 2- Mama’s Pickle Ecommerce</span>
+            <div class="work-card__text-group">
+              <h3 class="work-card__title">Mama’s Pickle</h3>
+              <p class="work-card__desc">
+                I have builted an entire business brand experience for pickle brand called “<strong>Mama’s Pickle</strong>”
+              </p>
+            </div>
+            <a href="./pages/mamas-pickle.html" class="btn btn--dark">
+              <span>View Work</span>
+              <img class="btn__icon" src="./assets/icons/arrow-up-right.svg" alt="" width="20" height="20" />
+            </a>
+          </div>
+          <div class="work-card__visual">
+            <img class="work-card__bg-blur" src="./assets/images/mamas-pickle-bg.png" alt="Mama's Pickle ecommerce showcase background" />
+            <div class="work-card__grid-lines" aria-hidden="true">
+              <span class="work-card__grid-v1"></span>
+              <span class="work-card__grid-v2"></span>
+            </div>
+            <div class="work-card__logo-box">
+              <div class="work-card__logo-mamas">
+                <img class="work-card__logo-mamas-mascot" src="./assets/icons/mamas-pickle-mascot.svg" alt="Mama's Pickle mascot" width="50" height="59" />
+                <img class="work-card__logo-mamas-text" src="./assets/icons/mamas-pickle-text.svg" alt="Mama's Pickle wordmark" width="72" height="36" />
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Product Design Casestudy Section -->
+    <section id="casestudies" class="section section--white casestudy animate-section" aria-labelledby="casestudy-title">
+      <div class="section-header">
+        <h2 id="casestudy-title" class="section-header__title">Product Design Casestudy</h2>
+        <div class="section-header__line" aria-hidden="true"></div>
+      </div>
+
+      <div class="casestudy-grid">
+        <article class="casestudy-card animate-card">
+          <div class="casestudy-card__media casestudy-card__media--mynest">
+            <img
+              class="casestudy-card__img-mynest"
+              src="./assets/images/mynest-mockup.png"
+              alt="Mynest App Revamp mobile screens"
+            />
+          </div>
+          <div class="casestudy-card__body">
+            <div class="casestudy-card__info">
+              <h3 class="work-card__title">Mynest App Revamp</h3>
+              <p class="work-card__desc">
+                An platform for office cab booking and PG food ordering. I worked on redesigning the platform to improve usability and overall experience.
+              </p>
+            </div>
+            <a href="#contact" class="btn btn--dark">
+              <span>View Work</span>
+              <img class="btn__icon" src="./assets/icons/arrow-up-right.svg" alt="" width="20" height="20" />
+            </a>
+          </div>
+        </article>
+
+        <article class="casestudy-card animate-card">
+          <div class="casestudy-card__media casestudy-card__media--ticket">
+            <img
+              class="casestudy-card__img-ticket"
+              src="./assets/images/ticket-management-mockup.png"
+              alt="Ticket Management dashboard interface"
+            />
+          </div>
+          <div class="casestudy-card__body">
+            <div class="casestudy-card__info">
+              <h3 class="work-card__title">Ticket Management</h3>
+              <p class="work-card__desc">
+                This project began as a 3-day UX design challenge that I took up with a de.
+              </p>
+            </div>
+            <a href="#contact" class="btn btn--dark">
+              <span>View Work</span>
+              <img class="btn__icon" src="./assets/icons/arrow-up-right.svg" alt="" width="20" height="20" />
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section section--dark services animate-section" aria-labelledby="services-title">
+      <div class="section-header section-header--dark">
+        <h2 id="services-title" class="section-header__title">Services</h2>
+        <div class="section-header__line" aria-hidden="true"></div>
+      </div>
+
+      <div class="services__layout">
+        <div class="services__intro">
+          <p class="services__headline">
+            Creating visually engaging, conversion focused websites.
+          </p>
+          <a href="#contact" class="btn btn--light">Book a Call</a>
+        </div>
+
+        <ul class="services__list">
+          <li class="services__item services__item--featured">
+            <h3 class="services__item-title">UI UX Design</h3>
+            <p class="services__item-desc">
+              Designing intuitive and user-friendly interfaces that make digital experiences simple, seamless, and enjoyable.
+            </p>
+            <span class="services__item-line" aria-hidden="true"></span>
+          </li>
+          <li class="services__item">
+            <h3 class="services__item-title">Product Design</h3>
+            <p class="services__item-desc">
+              Turning complex ideas into functional digital products that solve real problems and meet user needs.
+            </p>
+            <span class="services__item-line" aria-hidden="true"></span>
+          </li>
+          <li class="services__item">
+            <h3 class="services__item-title">Website Design</h3>
+            <p class="services__item-desc">
+              Creating visually engaging websites that communicate your brand, connect with your audience, and drive action.
+            </p>
+            <span class="services__item-line" aria-hidden="true"></span>
+          </li>
+          <li class="services__item">
+            <h3 class="services__item-title">Website Development</h3>
+            <p class="services__item-desc">
+              Bringing designs to life with responsive, high-performing websites built for a seamless experience across devices.
+            </p>
+            <span class="services__item-line" aria-hidden="true"></span>
+          </li>
+          <li class="services__item">
+            <h3 class="services__item-title">Interaction Design &amp; GSAP animations</h3>
+            <p class="services__item-desc">
+              Creating engaging interactions and fluid animations that add depth, personality, and life to digital experiences.
+            </p>
+            <span class="services__item-line" aria-hidden="true"></span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section section--white about animate-section" aria-labelledby="about-title">
+      <div class="about__inner">
+        <div class="section-header">
+          <h2 id="about-title" class="section-header__title">About me</h2>
+          <div class="section-header__line" aria-hidden="true"></div>
+        </div>
+        <p class="about__text">
+          Product Designer with 3.8 years of experience in fintech, e-commerce, CRM, and gaming. Specialized in design systems, user flows, and end-to-end product design for web and mobile platforms. Focused on improving usability, consistency, and scalable product experiences.
+        </p>
+      </div>
+    </section>
+
+    <!-- Work Experience Section -->
+    <section id="experience" class="section section--white" aria-labelledby="experience-title">
+      <div class="experience-section">
+        <h2 id="experience-title" class="experience-section__title">Work Experience</h2>
+
+        <div class="experience-dial">
+          <div class="experience-dial__arc-wrap">
+            <svg
+              id="experience-dial-svg"
+              class="experience-dial__svg"
+              viewBox="0 0 900 479"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            ></svg>
+          </div>
+
+          <div id="exp-content" class="experience-dial__content">
+            <div class="experience-dial__role-header">
+              <h3 id="exp-company" class="experience-dial__company">Blazon</h3>
+              <p id="exp-role" class="experience-dial__role">UI UX Designer</p>
+              <p id="exp-duration" class="experience-dial__duration">April 2023 – April 2024</p>
+            </div>
+            <p id="exp-desc" class="experience-dial__desc">
+              I began my career as a solo designer at Blazon, a digital marketing company, where I handled end-to-end design needs including websites, social media creatives, video editing, and brand identity assets, while also designing user-friendly websites that maintained consistency across brand identities through simple design systems. I collaborated directly with clients to translate their business goals into effective visual communication strategies. This role gave me a strong foundation in managing diverse design projects independently while ensuring creativity and brand alignment.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-spacer" class="footer-reveal-spacer" aria-hidden="true"></div>
+
+  <!-- Footer CTA Section -->
+  <footer id="contact" class="footer-cta">
+    <div class="footer-cta__pattern dot-grid-pattern" aria-hidden="true"></div>
+
+    <div class="footer-cta__content">
+      <div class="footer-cta__top">
+        <h2 class="footer-cta__heading">
+          Your website should do more than look good. It should convert. Let's build one.
+        </h2>
+        <a href="mailto:easudesign@gmail.com?subject=Book%20a%20Call%20-%20Portfolio%20Inquiry" class="btn btn--dark btn--lg">
+          Book a Call
+        </a>
+      </div>
+
+      <div class="footer-cta__chips">
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-chip">
+          <img class="contact-chip__icon" src="./assets/icons/linkedin.svg" alt="" width="24" height="24" />
+          <span>Linkedin</span>
+        </a>
+        <a href="https://www.behance.net" target="_blank" rel="noopener noreferrer" class="contact-chip">
+          <img class="contact-chip__icon" src="./assets/icons/behance.svg" alt="" width="24" height="24" />
+          <span>Behance</span>
+        </a>
+        <a href="tel:9677746629" class="contact-chip">
+          <img class="contact-chip__icon" src="./assets/icons/call.svg" alt="" width="24" height="24" />
+          <span>9677746629</span>
+        </a>
+        <a href="mailto:easudesign@gmail.com" class="contact-chip">
+          <img class="contact-chip__icon" src="./assets/icons/message.svg" alt="" width="24" height="24" />
+          <span>easudesign@gmail.com</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GSAP & Plugins -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollToPlugin.min.js" defer></script>
+  <script src="./js/animations/gsap-config.js" defer></script>
+  <script src="./js/animations/scroll-animations.js" defer></script>
+  <script src="./js/components/navigation.js" defer></script>
+  <script src="./js/components/services.js" defer></script>
+  <script src="./js/components/experience-dial.js" defer></script>
+  <script src="./js/components/HeroPixelGrid.js" defer></script>
+  <script src="./js/main.js" defer></script>
+</body>
+</html>

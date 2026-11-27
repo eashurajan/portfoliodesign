@@ -1,0 +1,15 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="56" height="728" viewBox="0 0 56 728" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Slider-control">
+<line id="Vertical-split-line" x1="28.125" y1="6.55671e-08" x2="28.125" y2="728" stroke-width="3" stroke="white"/>
+<g id="Control">
+<rect y="316" width="56" height="28" rx="14" fill="black" fill-opacity="0.1"/>
+<g id="Left-Arrow">
+<path id="Vector" d="M14.5 335L9.5 330L14.5 325" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+</g>
+<circle id="Ellipse 3" cx="28" cy="330" r="8" fill="white"/>
+<g id="Right-Arrow">
+<path id="Vector_2" d="M41.5 325L46.5 330L41.5 335" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+</g>
+</g>
+</g>
+</svg>
