@@ -299,10 +299,10 @@ ol {
 }
 
 .work-card__desc {
-  font-size: var(--fs-body-md);
+  font-size: var(--fs-body-sm);
   font-weight: 400;
-  line-height: var(--lh-body-md);
-  letter-spacing: var(--ls-body-md);
+  line-height: var(--lh-body-sm);
+  letter-spacing: var(--ls-body-sm);
   color: var(--color-text-secondary);
 }
 
@@ -447,11 +447,12 @@ ol {
 .casestudy-card__media {
   position: relative;
   width: 100%;
-  aspect-ratio: 644 / 374;
+  height: 280px;
+  max-height: 280px;
   display: flex;
   align-items: flex-start;
   justify-content: center;
-  padding: 7.45% 10.42% 0;
+  padding: clamp(32px, 3.33vw, 48px) clamp(32px, 5vw, 72px) 0;
   border-radius: var(--radius-card-md);
   overflow: hidden;
 }
@@ -528,6 +529,11 @@ ol {
 
   .casestudy-grid {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .casestudy-card__media {
+    height: auto;
+    max-height: 280px;
   }
 
   .casestudy-card__body {
@@ -1001,6 +1007,13 @@ ol {
   color: var(--color-text-secondary);
 }
 
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
 .hero__pattern {
   width: 100%;
   height: 238px;
@@ -1109,8 +1122,6 @@ ol {
   height: auto;
   opacity: 1;
   margin-top: 16px;
-  font-size: var(--fs-body-md);
-  line-height: var(--lh-body-md);
 }
 
 .services__item-line {
@@ -2156,6 +2167,133 @@ ol {
   display: block;
 }
 
+/* Ticket Management Case Study Additions */
+.case-hero__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  width: 100%;
+}
+
+.case-hero__meta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.case-hero__meta-label {
+  font-family: var(--font-primary);
+  font-size: var(--fs-eyebrow);
+  font-weight: 500;
+  line-height: 16px;
+  color: var(--color-text-secondary);
+}
+
+.case-hero__meta-value {
+  font-family: var(--font-primary);
+  font-size: var(--fs-body-sm);
+  font-weight: 600;
+  line-height: 20px;
+  color: var(--color-text-primary);
+}
+
+.case-bullets {
+  margin-top: 12px;
+  padding-left: 18px;
+  list-style: disc;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.case-bullets li {
+  font-family: var(--font-primary);
+  font-size: var(--fs-body-sm);
+  line-height: 22px;
+  color: var(--color-text-secondary);
+}
+
+.ticket-showcase {
+  width: 100%;
+  padding: 60px max(80px, calc((100% - var(--container-max-width)) / 2));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 48px;
+}
+
+.ticket-showcase__img {
+  width: 100%;
+  max-width: 1120px;
+  height: auto;
+  display: block;
+}
+
+.ticket-research-group {
+  width: 100%;
+  max-width: 960px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.ticket-research-group__title {
+  font-family: var(--font-primary);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+  letter-spacing: -0.4px;
+  color: var(--color-text-primary);
+}
+
+.ticket-research-group__desc {
+  font-family: var(--font-primary);
+  font-size: var(--fs-body-sm);
+  line-height: 22px;
+  color: var(--color-text-secondary);
+}
+
+.ticket-research-group__svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-top: 8px;
+}
+
+.ticket-ui-showcase {
+  width: 100%;
+  background-color: var(--color-bg-dark);
+  padding: 80px max(80px, calc((100% - var(--container-max-width)) / 2));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 64px;
+}
+
+.ticket-ui-showcase__item {
+  width: 100%;
+  max-width: 1120px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ticket-ui-showcase__caption {
+  font-family: var(--font-primary);
+  font-size: var(--fs-body-sm);
+  font-weight: 500;
+  line-height: 20px;
+  color: var(--color-text-dark-muted);
+}
+
+.ticket-ui-showcase__img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-card-md);
+  display: block;
+}
+
 /* Tablet Breakpoint (768px) */
 @media (max-width: 768px) {
   .case-back-btn {
@@ -2185,6 +2323,12 @@ ol {
   .case-section__body {
     min-width: 0;
     width: 100%;
+  }
+
+  .ticket-showcase,
+  .ticket-ui-showcase {
+    padding: 48px 32px;
+    gap: 40px;
   }
 
   .comparison-showcase {
@@ -2337,8 +2481,11 @@ ol {
     height: 22px;
   }
 
-  .questions-showcase {
+  .questions-showcase,
+  .ticket-showcase,
+  .ticket-ui-showcase {
     padding: 32px 16px;
+    gap: 32px;
   }
 
   .audit-showcase {
@@ -2400,4 +2547,59 @@ ol {
   .brand-color-cards {
     gap: 32px;
   }
+}
+
+/* ==========================================================================
+   Letter-by-Letter Stagger Hover Animation
+   ========================================================================== */
+
+.letter-stagger {
+  position: relative;
+}
+
+.letter-stagger__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.letter-stagger__visual {
+  display: inline;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  color: inherit;
+}
+
+.letter-stagger__word {
+  display: inline-block;
+  white-space: nowrap;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  vertical-align: top;
+}
+
+.letter-stagger__char-wrap {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+}
+
+.letter-stagger__char {
+  display: inline-block;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  text-shadow: 0 1.35em 0 currentColor;
+  will-change: transform;
 }

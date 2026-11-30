@@ -7,8 +7,8 @@
   /* Colors - Buttons */
   --color-btn-dark-bg: #222222;
   --color-btn-dark-border: #000000;
-  --color-btn-light-bg: #ecf3fb;
-  --color-btn-light-border: #c7ccd2;
+  --color-btn-light-bg: #ecf0f4;
+  --color-btn-light-border: #cadaec;
 
   /* Colors - Text */
   --color-text-primary: #000000;
@@ -39,7 +39,7 @@
 
   /* Shadows */
   --shadow-btn-dark-inset: inset 0px 3px 4px 0px rgba(255, 255, 255, 0.32);
-  --shadow-btn-light-inset: inset 0px 3px 4px 0px rgba(0, 0, 0, 0.32);
+  --shadow-btn-light-inset: inset 0px 3px 4px 0px rgba(255, 255, 255, 0.69);
   --shadow-btn-subtle-inset: inset 0px 3px 4px 0px rgba(255, 255, 255, 0.69);
   --shadow-chip: 0px 2px 15.6px 0px rgba(0, 0, 0, 0.1);
   --shadow-question-pill: 0px 4px 16px 0px rgba(0, 0, 0, 0.1);

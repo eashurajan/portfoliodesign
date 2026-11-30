@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Transforming MyNest — Case Study | Eashurajan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+  <a href="../index.html" class="case-back-btn" aria-label="Back to home">
+    <img class="case-back-btn__icon" src="../assets/icons/back-arrow.svg" alt="" width="24" height="24" />
+  </a>
+
+  <main class="main-content case-study-main">
+    <!-- Case Study Hero -->
+    <section class="case-hero" aria-labelledby="case-hero-title">
+      <div class="case-hero__left">
+        <div class="case-hero__heading-group">
+          <h1 id="case-hero-title" class="case-hero__title">Transforming MyNest</h1>
+          <p class="case-hero__subtitle">Redesigning an Internal Service App to Reduce HR Dependency</p>
+        </div>
+
+        <div class="case-hero__meta">
+          <div class="case-hero__meta-item">
+            <span class="case-hero__meta-label">Role</span>
+            <span class="case-hero__meta-value">Product Designer</span>
+          </div>
+          <div class="case-hero__meta-item">
+            <span class="case-hero__meta-label">Platform</span>
+            <span class="case-hero__meta-value">Internal Mobile App</span>
+          </div>
+          <div class="case-hero__meta-item">
+            <span class="case-hero__meta-label">Company</span>
+            <span class="case-hero__meta-value">Codesculpt Innovations</span>
+          </div>
+        </div>
+
+        <a href="#final-design" class="btn btn--dark">
+          <span>View Final Design</span>
+          <img class="btn__icon" src="../assets/icons/arrow-up-right.svg" alt="" width="20" height="20" />
+        </a>
+      </div>
+
+      <div class="case-hero__right">
+        <p class="case-hero__lead">
+          Streamlining cab bookings, weekly meal selections, and issue reporting into a self-service employee experience.
+        </p>
+        <div class="case-hero__overview">
+          <p>
+            Codesculpt Innovations provides cab services, accommodation, and food facilities for employees staying near the office through an internal app called <strong>MyNest</strong>.
+          </p>
+          <p>
+            As both an employee using the app for over a year and a Product Designer, I partnered with the PM to revamp the core workflows after HR raised concerns about growing support requests.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hero Visual -->
+    <section class="case-section animate-section" aria-label="MyNest revamped app preview">
+      <div class="case-fullbleed-media">
+        <img
+          class="case-fullbleed-media__img"
+          src="../assets/images/mynest/fig-00-hero.png"
+          alt="Hand holding an iPhone displaying the revamped MyNest home screen"
+          loading="eager"
+        />
+      </div>
+    </section>
+
+    <!-- (01) Introduction & Why Revamp? -->
+    <section class="case-section animate-section" aria-labelledby="section-01-title">
+      <div class="case-section__row case-section__row--discovery">
+        <span class="case-section__num">(01)</span>
+        <div class="case-section__content-wrap">
+          <h2 id="section-01-title" class="case-section__heading">
+            Introduction &amp; Why Revamp?
+          </h2>
+          <div class="case-section__body">
+            <p>
+              MyNest allows employees to manage daily essentials in one place:
+            </p>
+            <ul class="case-bullets">
+              <li>Book cab trips</li>
+              <li>Select weekly food menus</li>
+              <li>Participate in polls</li>
+            </ul>
+            <p>
+              The project was initiated after the HR team raised concerns about the growing volume of employee requests related to meal services, cab bookings, and support issues. Due to limitations in the existing experience, employees frequently depended on HR to find alternatives for cancelled cab trips, raise support tickets, and report meal-related concerns.
+            </p>
+            <p class="case-section__emphasis">
+              I documented the friction points and aligned with the PM on a focused revamp to reduce user effort, improve usability, and create a true self-service experience.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- (02) Analysis of Usability Gaps -->
+    <section class="case-section animate-section" aria-labelledby="section-02-title">
+      <div class="case-section__row">
+        <span class="case-section__num">(02)</span>
+        <div class="case-section__content-wrap">
+          <h2 id="section-02-title" class="case-section__heading">
+            Analysis of Usability Gaps
+          </h2>
+          <div class="case-section__body">
+            <p>
+              Auditing the existing app uncovered several UX and usability issues across Cab Booking, Food Menu Selection, and Ticket Raising that impacted efficiency and user confidence:
+            </p>
+            <ul class="case-bullets">
+              <li>Confusion in booking flows for cab trips (unclear “Customize” action and pickup/drop swap icon)</li>
+              <li>High cognitive load in the food selection process due to tab switching and weak visual hierarchy</li>
+              <li>Lack of clarity in actions, redundant navigation, and missing feedback in ticket raising</li>
+              <li>Poor overall workflow efficiency</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="ticket-showcase dotted-bg">
+        <div class="ticket-research-group">
+          <h3 class="ticket-research-group__title">Cab Booking &amp; Hidden “Customize” Action</h3>
+          <p class="ticket-research-group__desc">
+            Users could modify trip timings directly before booking, making “Customize” unclear. Because “Customize” only enabled after booking, renaming it to “Edit Trip” better reflects its purpose.
+          </p>
+          <img
+            class="ticket-showcase__img"
+            src="../assets/images/mynest/fig-01-cab-gap.png"
+            alt="Annotated old Cab Booking UI showing date, swap icon, and hierarchy issues"
+            loading="lazy"
+          />
+          <img
+            class="ticket-showcase__img"
+            src="../assets/images/mynest/fig-02-customize-states.png"
+            alt="Four states of the old Cab Booking card showing Customize and date state ambiguity"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="ticket-research-group">
+          <h3 class="ticket-research-group__title">Food Menu Selection</h3>
+          <p class="ticket-research-group__desc">
+            Separate “Menu Selection” and “My Selection” tabs forced back-and-forth switching, blurred current choices with history, and relied on a weak visual hierarchy and misused “Skip this” checkbox.
+          </p>
+          <img
+            class="ticket-showcase__img"
+            src="../assets/images/mynest/fig-03-food-tabs.png"
+            alt="Old Menu Selection and My Selection tabs comparison"
+            loading="lazy"
+          />
+          <img
+            class="ticket-showcase__img"
+            src="../assets/images/mynest/fig-04-food-history.png"
+            alt="Old My Selection screen blurring current choices with meal history"
+            loading="lazy"
+          />
+          <img
+            class="ticket-showcase__img"
+            src="../assets/images/mynest/fig-05-food-gaps.png"
+            alt="Annotated old Food Menu screen showing hierarchy, date selection, and component issues"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="ticket-research-group">
+          <h3 class="ticket-research-group__title">Ticket Raising</h3>
+          <p class="ticket-research-group__desc">
+            Redundant “Add Tickets” and “Raise Ticket” CTAs led to the same flow, and tab switching duplicated the Issue Category dropdown inside the form.
+          </p>
+          <img
+            class="ticket-showcase__img"
+            src="../assets/images/mynest/fig-06-ticket-redundant.png"
+            alt="Old My Tickets screen with redundant Add Tickets and Raise Ticket actions"
+            loading="lazy"
+          />
+          <img
+            class="ticket-showcase__img"
+            src="../assets/images/mynest/fig-07-ticket-nav.png"
+            alt="Old Ticket Raising flow showing redundant tab and dropdown category selection"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- (03) Problem Statement, Pain Points & Operational Impact -->
+    <section class="case-section animate-section" aria-labelledby="section-03-title">
+      <div class="case-section__row">
+        <span class="case-section__num">(03)</span>
+        <div class="case-section__content-wrap">
+          <h2 id="section-03-title" class="case-section__heading">
+            Problem Statement &amp; User Pain Points
+          </h2>
+          <div class="case-section__body">
+            <p class="case-section__emphasis">
+              MyNest was built around system processes rather than user workflows, causing friction in routine tasks and increasing operational dependency on HR.
+            </p>
+            <p>
+              We conducted usability testing with <strong>8 employees</strong> on key tasks and identified five recurring pain points:
+            </p>
+            <ul class="case-bullets">
+              <li>The custom cab booking workflow lacked clarity, causing confusion during trip scheduling.</li>
+              <li>Deleted trips could not be recovered, forcing users to rely on HR for manual assistance.</li>
+              <li>Users had to manually cross-check meal selections before submission to avoid errors.</li>
+              <li>Meal selections were frequently missed due to poor visibility within the workflow.</li>
+              <li>Raising support tickets required excessive manual effort and disconnected navigation flows.</li>
+            </ul>
+            <p>
+              <strong>Operational Impact:</strong> Employees relied on HR for routine assistance, workflow inefficiencies slowed task completion, and poor discoverability reduced self-service efficiency.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- (04) The Goal, Success Metrics & Constraints -->
+    <section class="case-section animate-section" aria-labelledby="section-04-title">
+      <div class="case-section__row">
+        <span class="case-section__num">(04)</span>
+        <div class="case-section__content-wrap">
+          <h2 id="section-04-title" class="case-section__heading">
+            Goal, Success Metrics &amp; Constraints
+          </h2>
+          <div class="case-section__body">
+            <p>
+              <strong>The Goal:</strong> Redesign MyNest to improve usability, streamline workflows, and enhance the overall user experience.
+            </p>
+            <p><strong>Success Metrics:</strong></p>
+            <ul class="case-bullets">
+              <li><strong>Task success rate</strong> (completed without errors)</li>
+              <li><strong>Time taken</strong> to complete a task</li>
+              <li><strong>Post-action rechecks</strong> (measuring user clarity and confidence)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="ticket-showcase dotted-bg">
+        <img
+          class="ticket-showcase__img"
+          src="../assets/images/mynest/fig-08-constraints.png"
+          alt="Sticky notes outlining backend API, business rules, engineering resources, and operational constraints"
+          loading="lazy"
+        />
+      </div>
+    </section>
+
+    <!-- (05) Ideation & Solution -->
+    <section class="case-section animate-section" aria-labelledby="section-05-title">
+      <div class="case-section__row">
+        <span class="case-section__num">(05)</span>
+        <div class="case-section__content-wrap">
+          <h2 id="section-05-title" class="case-section__heading">
+            Ideation &amp; Solution
+          </h2>
+          <div class="case-section__body">
+            <p>
+              After rough hand-drawn wireframes, I translated the insights into focused workflow improvements across cab booking, trip customization, and food menu management.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="ticket-showcase dotted-bg">
+        <div class="ticket-research-group">
+          <h3 class="ticket-research-group__title">Cab Trip Booking &amp; Contextual Banner</h3>
+          <p class="ticket-research-group__desc">
+            Removed the rarely used “My Ride History” tab, introduced a “This Week / Next Week” switcher under My Trips, and surfaced a contextual booking banner only on Thursdays and Fridays when next week’s booking opens.
+          </p>
+          <img
+            class="ticket-showcase__img"
+            src="../assets/images/mynest/fig-09-cab-revamp.png"
+            alt="Comparison of old Cab Booking vs revamped home screen with contextual Booking Opened banner"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="ticket-research-group">
+          <h3 class="ticket-research-group__title">Quick Book: Entire Week in a Single Tap</h3>
+          <p class="ticket-research-group__desc">
+            Added a “Select Entire Week” checkbox with helper text so employees with a fixed schedule can book all days in one step.
+          </p>
+          <img
+            class="ticket-showcase__img"
+            src="../assets/images/mynest/fig-10-quick-book.png"
+            alt="Revamped Book Next Week's Trip sheet showing Select Entire Week bulk booking"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="ticket-research-group">
+          <h3 class="ticket-research-group__title">Flexible Trip Customization &amp; Clear Trip Info</h3>
+          <p class="ticket-research-group__desc">
+            Introduced a “Customize” flow for day-by-day trip types, clear “-” indicators for skipped days, and a redesigned Trip Info card with explicit Pickup/Drop details and arrival ETA.
+          </p>
+          <img
+            class="ticket-showcase__img"
+            src="../assets/images/mynest/fig-11-customize-flow.png"
+            alt="Revamped Customize Trip flow with per-day trip type selection"
+            loading="lazy"
+          />
+          <img
+            class="ticket-showcase__img"
+            src="../assets/images/mynest/fig-12-mytrips-tab.png"
+            alt="My Trips This Week and Next Week switcher with skipped day indicator"
+            loading="lazy"
+          />
+          <img
+            class="ticket-showcase__img"
+            src="../assets/images/mynest/fig-13-trip-info.png"
+            alt="Comparison of Old Trip Info card vs Revamped Trip Info card"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="ticket-research-group">
+          <h3 class="ticket-research-group__title">Food Menu, Accordions &amp; Issue Reporting</h3>
+          <p class="ticket-research-group__desc">
+            Replaced separate tabs with a weekend “Select Menu for Next Week” banner, added a toggle control to skip meals, organized days into collapsible accordions, and built an in-app flow for meal feedback and issue reporting.
+          </p>
+          <img
+            class="ticket-showcase__img"
+            src="../assets/images/mynest/fig-14-food-revamp.png"
+            alt="Comparison of Old Food Menu vs Revamped Food Menu"
+            loading="lazy"
+          />
+          <img
+            class="ticket-showcase__img"
+            src="../assets/images/mynest/fig-15-food-accordion.png"
+            alt="Revamped Food Menu selection with skip toggles and accordion states"
+            loading="lazy"
+          />
+          <img
+            class="ticket-showcase__img"
+            src="../assets/images/mynest/fig-16-food-feedback.png"
+            alt="Revamped Meal Details, Feedback rating, and Report a Meal Issue screens"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- (06) Key Edge Cases & Trade-offs -->
+    <section class="case-section animate-section" aria-labelledby="section-06-title">
+      <div class="case-section__row">
+        <span class="case-section__num">(06)</span>
+        <div class="case-section__content-wrap">
+          <h2 id="section-06-title" class="case-section__heading">
+            Key Edge Cases &amp; Trade-offs
+          </h2>
+          <div class="case-section__body">
+            <p>
+              To prevent employees from missing critical deadlines for cab reservations and meal selections, a contextual <strong>“Pending Actions”</strong> reminder was introduced with direct navigation to each task.
+            </p>
+            <ul class="case-bullets">
+              <li><strong>Cab Check-in:</strong> Retained manual QR verification for compliance while simplifying the check-in UI.</li>
+              <li><strong>Meal Selection:</strong> Preserved post-deadline business locks while improving visibility and reminders beforehand.</li>
+              <li><strong>Implementation Constraints:</strong> Designed strictly within existing backend systems, APIs, and engineering capacity.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="ticket-showcase dotted-bg">
+        <img
+          class="ticket-showcase__img"
+          src="../assets/images/mynest/fig-17-edge-cases.png"
+          alt="Sticky notes covering missed cab booking and missed meal selection edge cases"
+          loading="lazy"
+        />
+        <img
+          class="ticket-showcase__img"
+          src="../assets/images/mynest/fig-18-pending-actions.png"
+          alt="Pending Actions reminder bottom sheet and deadline warning modal"
+          loading="lazy"
+        />
+      </div>
+    </section>
+
+    <!-- (07) Usability Testing with Real Users & Outcomes -->
+    <section class="case-section animate-section" aria-labelledby="section-07-title">
+      <div class="case-section__row">
+        <span class="case-section__num">(07)</span>
+        <div class="case-section__content-wrap">
+          <h2 id="section-07-title" class="case-section__heading">
+            Usability Testing &amp; Outcomes
+          </h2>
+          <div class="case-section__body">
+            <p>
+              I tested the high-level prototype with <strong>12 participants</strong> across Finance, Hospitality, Digital Marketing, Graphic Design, and Product Design on cab booking, meal selection, and issue reporting.
+            </p>
+            <p>
+              <strong>Key Findings &amp; 4 Iterations:</strong> Users overlooked the bottom “Customize” button and searched near date selection instead; chip buttons also caused single- vs. multi-select confusion. Moving “Customize Trip” to the top as a text link and adding radio-style dots to chips resolved both issues.
+            </p>
+            <p class="case-section__emphasis">
+              Outcomes: Task success rate (error-free) improved by 20%, time to complete tasks improved by 30%, and post-action rechecks dropped by 70%.
+            </p>
+            <p>
+              <strong>Behavioral Insight:</strong> Testing across diverse departments revealed varying mental models—for example, Product Design participants paused to evaluate the visual layout before starting tasks, reinforcing why diverse user samples are essential.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="ticket-showcase dotted-bg">
+        <img
+          class="ticket-showcase__img"
+          src="../assets/images/mynest/fig-19-pre-iteration.png"
+          alt="Pre-iteration Book Next Week's Trip sheet with Customize at the bottom"
+          loading="lazy"
+        />
+        <img
+          class="ticket-showcase__img"
+          src="../assets/images/mynest/fig-20-chip-confusion.png"
+          alt="Zoomed callout on chip-based trip type selection confusion"
+          loading="lazy"
+        />
+        <img
+          class="ticket-showcase__img"
+          src="../assets/images/mynest/fig-21-final-iterated.png"
+          alt="Before Iteration vs Finalized Book Next Week's Trip sheet"
+          loading="lazy"
+        />
+      </div>
+    </section>
+
+    <!-- (08) Final Design -->
+    <section id="final-design" class="case-section animate-section" aria-labelledby="section-08-title">
+      <div class="case-section__row">
+        <span class="case-section__num">(08)</span>
+        <div class="case-section__content-wrap">
+          <h2 id="section-08-title" class="case-section__heading">
+            Final Design Flows
+          </h2>
+          <div class="case-section__body">
+            <p>
+              Below is the finalized <strong>MyNest</strong> design organized in a flow-based sequence across cab booking, bulk and custom trip selection, trip history &amp; issue reporting, food menu planning, and poll voting.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="ticket-ui-showcase">
+        <figure class="ticket-ui-showcase__item">
+          <figcaption class="ticket-ui-showcase__caption">01 — Cab Trip Booking Flow &amp; QR Check-in</figcaption>
+          <img
+            class="ticket-ui-showcase__img"
+            src="../assets/images/mynest/fig-22-final-cab-flow.png"
+            alt="Final Cab Trip Booking Flow screens including Active Trip, Book Upcoming Trips, and Confirm Ride via QR"
+            loading="lazy"
+          />
+        </figure>
+
+        <figure class="ticket-ui-showcase__item">
+          <figcaption class="ticket-ui-showcase__caption">02 — Bulk Trip Selection (Select Entire Week)</figcaption>
+          <img
+            class="ticket-ui-showcase__img"
+            src="../assets/images/mynest/fig-23-final-bulk.png"
+            alt="Bulk Trip Selection screens showing Select Entire Week, Review & Edit Trip, and Trip Booked Successfully"
+            loading="lazy"
+          />
+        </figure>
+
+        <figure class="ticket-ui-showcase__item">
+          <figcaption class="ticket-ui-showcase__caption">03 — Customize Trip Selection</figcaption>
+          <img
+            class="ticket-ui-showcase__img"
+            src="../assets/images/mynest/fig-24-final-customize.png"
+            alt="Customize Trip Selection screens by day with Skip Trip option"
+            loading="lazy"
+          />
+        </figure>
+
+        <figure class="ticket-ui-showcase__item">
+          <figcaption class="ticket-ui-showcase__caption">04 — Manage Trip History &amp; Profile</figcaption>
+          <img
+            class="ticket-ui-showcase__img"
+            src="../assets/images/mynest/fig-25-final-history-1.png"
+            alt="Profile, Trip History, Select Trip Time, and Report an Issue screens"
+            loading="lazy"
+          />
+        </figure>
+
+        <figure class="ticket-ui-showcase__item">
+          <figcaption class="ticket-ui-showcase__caption">05 — Trip Issue Reporting &amp; Attachments</figcaption>
+          <img
+            class="ticket-ui-showcase__img"
+            src="../assets/images/mynest/fig-26-final-history-2.png"
+            alt="Report an Issue filling, attachment upload, submission, and Reported Issue badge"
+            loading="lazy"
+          />
+        </figure>
+
+        <figure class="ticket-ui-showcase__item">
+          <figcaption class="ticket-ui-showcase__caption">06 — Viewing Reported Trip Issues</figcaption>
+          <img
+            class="ticket-ui-showcase__img"
+            src="../assets/images/mynest/fig-27-final-history-3.png"
+            alt="View Trip Issue sheet, Profile Reported Issue entry, and Reported Issue list"
+            loading="lazy"
+          />
+        </figure>
+
+        <figure class="ticket-ui-showcase__item">
+          <figcaption class="ticket-ui-showcase__caption">07 — Food Menu Overview &amp; Weekly Tabs</figcaption>
+          <img
+            class="ticket-ui-showcase__img"
+            src="../assets/images/mynest/fig-28-final-food-1.png"
+            alt="Food Menu Overview, sticky selection banner, This Week view, and Next Week planning"
+            loading="lazy"
+          />
+        </figure>
+
+        <figure class="ticket-ui-showcase__item">
+          <figcaption class="ticket-ui-showcase__caption">08 — Food Menu Edit &amp; Accordion States</figcaption>
+          <img
+            class="ticket-ui-showcase__img"
+            src="../assets/images/mynest/fig-29-final-food-2.png"
+            alt="Edit Menu, Expanded Next Week Menu, Accordion Collapsed View, and Editable Planning"
+            loading="lazy"
+          />
+        </figure>
+
+        <figure class="ticket-ui-showcase__item">
+          <figcaption class="ticket-ui-showcase__caption">09 — Report Meal Issue</figcaption>
+          <img
+            class="ticket-ui-showcase__img"
+            src="../assets/images/mynest/fig-30-final-food-issue.png"
+            alt="Meal Overview, Meal Action sheet, and Report Meal Issue form states"
+            loading="lazy"
+          />
+        </figure>
+
+        <figure class="ticket-ui-showcase__item">
+          <figcaption class="ticket-ui-showcase__caption">10 — Meal Feedback</figcaption>
+          <img
+            class="ticket-ui-showcase__img"
+            src="../assets/images/mynest/fig-31-final-food-feedback.png"
+            alt="Meal Feedback 5-star rating and submitted states"
+            loading="lazy"
+          />
+        </figure>
+
+        <figure class="ticket-ui-showcase__item">
+          <figcaption class="ticket-ui-showcase__caption">11 — Poll Voting</figcaption>
+          <img
+            class="ticket-ui-showcase__img"
+            src="../assets/images/mynest/fig-32-final-poll.png"
+            alt="Poll Screen and Poll Vote Screen showing live vote percentages"
+            loading="lazy"
+          />
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- GSAP & Plugins -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollToPlugin.min.js" defer></script>
+  <script src="../js/animations/gsap-config.js" defer></script>
+  <script src="../js/animations/scroll-animations.js" defer></script>
+  <script src="../js/animations/letter-stagger.js" defer></script>
+  <script src="../js/animations/button-arrow.js" defer></script>
+  <script src="../js/components/navigation.js" defer></script>
+  <script src="../js/components/HeroPixelGrid.js" defer></script>
+  <script src="../js/main.js" defer></script>
+</body>
+</html>

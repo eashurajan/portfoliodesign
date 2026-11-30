@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ticket Management (Respondly) — Case Study | Eashurajan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/main.css" />
+</head>
+<body>
+  <a href="../index.html" class="case-back-btn" aria-label="Back to home">
+    <img class="case-back-btn__icon" src="../assets/icons/back-arrow.svg" alt="" width="24" height="24" />
+  </a>
+
+  <main class="main-content case-study-main">
+    <!-- Case Study Hero -->
+    <section class="case-hero" aria-labelledby="case-hero-title">
+      <div class="case-hero__left">
+        <div class="case-hero__heading-group">
+          <h1 id="case-hero-title" class="case-hero__title">Ticket Management</h1>
+          <p class="case-hero__subtitle">Respondly — Customer Support & Help Desk Dashboard</p>
+        </div>
+
+        <div class="case-hero__meta">
+          <div class="case-hero__meta-item">
+            <span class="case-hero__meta-label">Duration</span>
+            <span class="case-hero__meta-value">3 days</span>
+          </div>
+          <div class="case-hero__meta-item">
+            <span class="case-hero__meta-label">Platform</span>
+            <span class="case-hero__meta-value">Web Application</span>
+          </div>
+          <div class="case-hero__meta-item">
+            <span class="case-hero__meta-label">User</span>
+            <span class="case-hero__meta-value">Customer Support / Help Desk</span>
+          </div>
+        </div>
+
+        <a href="#final-outcome" class="btn btn--dark">
+          <span>View Final UI</span>
+          <img class="btn__icon" src="../assets/icons/arrow-up-right.svg" alt="" width="20" height="20" />
+        </a>
+      </div>
+
+      <div class="case-hero__right">
+        <p class="case-hero__lead">
+          Exploring how businesses manage customer issues through ticketing systems and how design can simplify that experience.
+        </p>
+        <div class="case-hero__overview">
+          <p>
+            This project began as a 3-day design challenge that I took up with a friend separately. We wanted to collaborate on something practical and relevant, so I suggested the idea of designing a customer support dashboard.
+          </p>
+          <p>
+            I saw this as a good opportunity to practice rapid problem solving under a time limit, learn how customer support workflows operate, and apply UI/UX thinking to a real-world SaaS problem.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hero Visual -->
+    <section class="case-section animate-section" aria-label="Respondly dashboard preview">
+      <div class="case-fullbleed-media">
+        <img
+          class="case-fullbleed-media__img"
+          src="../assets/images/ticket-management/hero-laptop-mockup.png"
+          alt="Laptop displaying the Respondly Ticket Management dashboard"
+          loading="eager"
+        />
+      </div>
+    </section>
+
+    <!-- (01) How I Started & Research Approach -->
+    <section class="case-section animate-section" aria-labelledby="section-01-title">
+      <div class="case-section__row case-section__row--discovery">
+        <span class="case-section__num">(01)</span>
+        <div class="case-section__content-wrap">
+          <h2 id="section-01-title" class="case-section__heading">
+            How I Started & Research Approach
+          </h2>
+          <div class="case-section__body">
+            <p>
+              I began with secondary research, asking key questions to understand the role of customer support agents and managers. This clarified their responsibilities, common challenges, and workflows so I could map out the user flow accurately.
+            </p>
+            <p class="case-section__emphasis">I saw this challenge as an opportunity to:</p>
+            <ul class="case-bullets">
+              <li>Practice rapid problem-solving under a time limit.</li>
+              <li>Learn how customer support workflows operate day to day.</li>
+              <li>Apply UI/UX thinking to a real-world SaaS problem.</li>
+            </ul>
+            <p>
+              Since I didn’t have direct access to customer support teams, I explored articles, case studies, and SaaS platforms—and conducted a competitor analysis of Zendesk, Freshdesk, and Zoho Desk to identify common patterns, industry standards, and opportunities to improve the experience.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="ticket-showcase dotted-bg">
+        <img
+          class="ticket-showcase__img"
+          src="../assets/images/ticket-management/research-approach-board.png"
+          alt="FigJam research board showing customer support workflow mapping and notes"
+          loading="lazy"
+        />
+      </div>
+    </section>
+
+    <!-- (02) Secondary Research Questions -->
+    <section class="case-section animate-section" aria-labelledby="section-02-title">
+      <div class="case-section__row">
+        <span class="case-section__num">(02)</span>
+        <div class="case-section__content-wrap">
+          <h2 id="section-02-title" class="case-section__heading">
+            Secondary Research Questions
+          </h2>
+          <div class="case-section__body">
+            <p>
+              To understand both support agents and managers—and how tickets are created, assigned, escalated, and resolved—I framed targeted secondary research questions across three focus areas.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="ticket-showcase dotted-bg">
+        <div class="ticket-research-group">
+          <h3 class="ticket-research-group__title">Support Agent Focus Questions</h3>
+          <p class="ticket-research-group__desc">
+            Getting a clear understanding of agent workflow by framing questions around daily tasks, information needs, and pain points.
+          </p>
+          <img
+            class="ticket-research-group__svg"
+            src="../assets/images/ticket-management/questions-support-agent.svg"
+            alt="Sticky notes listing 7 Support Agent focus research questions"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="ticket-research-group">
+          <h3 class="ticket-research-group__title">Support Manager Focus Questions</h3>
+          <p class="ticket-research-group__desc">
+            Exploring how managers monitor team performance, track key metrics, handle escalations, and make decisions using dashboards.
+          </p>
+          <img
+            class="ticket-research-group__svg"
+            src="../assets/images/ticket-management/questions-support-manager.svg"
+            alt="Sticky notes listing 5 Support Manager focus research questions"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="ticket-research-group">
+          <h3 class="ticket-research-group__title">General / Process-Level Questions</h3>
+          <p class="ticket-research-group__desc">
+            Understanding the overall lifecycle and operations of support teams—from multi-channel ticket intake to status transitions and bottlenecks.
+          </p>
+          <img
+            class="ticket-research-group__svg"
+            src="../assets/images/ticket-management/questions-general-process.svg"
+            alt="Sticky notes listing 4 General and Process-Level research questions"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- (03) Identifying Key Metrics -->
+    <section class="case-section animate-section" aria-labelledby="section-03-title">
+      <div class="case-section__row">
+        <span class="case-section__num">(03)</span>
+        <div class="case-section__content-wrap">
+          <h2 id="section-03-title" class="case-section__heading">
+            Identifying Key Metrics
+          </h2>
+          <div class="case-section__body">
+            <p>
+              From secondary research, I identified the core business metrics used to monitor ticket trends and team performance. Aligning the information hierarchy with these metrics ensured the dashboard helps agents manage tickets and managers track overall support effectiveness:
+            </p>
+            <ul class="case-bullets">
+              <li>Total, solved, on hold, pending, and escalated tickets</li>
+              <li>Ticket categories trend</li>
+              <li>Channel-based trend (calls, live chat, email, web form)</li>
+              <li>Ticket volume trend (today, yesterday, this week, this month, and custom date ranges)</li>
+              <li>Customer satisfaction score (CSAT) and survey comments</li>
+              <li>Average first response time</li>
+              <li>Resolution rate</li>
+              <li>Average resolution time & average turnaround time</li>
+              <li>Anomaly alerts panel for analytics-detected spikes</li>
+              <li>SLA score for individual agents and the overall team</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- (04) UI Design: The Final Outcome -->
+    <section id="final-outcome" class="case-section animate-section" aria-labelledby="section-04-title">
+      <div class="case-section__row">
+        <span class="case-section__num">(04)</span>
+        <div class="case-section__content-wrap">
+          <h2 id="section-04-title" class="case-section__heading">
+            UI Design: The Final Outcome
+          </h2>
+          <div class="case-section__body">
+            <p>
+              The initial stages involved mapping out user flows and creating low-fidelity wireframes to define the core structure. Below is the final <strong>Respondly</strong> dashboard solution across overview metrics, ticket queues, omnichannel threads, and analytics.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="ticket-ui-showcase">
+        <figure class="ticket-ui-showcase__item">
+          <figcaption class="ticket-ui-showcase__caption">01 — Respondly Dashboard Overview</figcaption>
+          <img
+            class="ticket-ui-showcase__img"
+            src="../assets/images/ticket-management/ui-01-dashboard.png"
+            alt="Respondly Dashboard showing Ticket Status, Ticket Volume by Time, Channel Volume Trends, and High Priority Tickets"
+            loading="lazy"
+          />
+        </figure>
+
+        <figure class="ticket-ui-showcase__item">
+          <figcaption class="ticket-ui-showcase__caption">02 — Tickets Queue & Filtering</figcaption>
+          <img
+            class="ticket-ui-showcase__img"
+            src="../assets/images/ticket-management/ui-03-tickets-list.png"
+            alt="Respondly Tickets list view with Active and Closed tabs, filters, search, and ticket table"
+            loading="lazy"
+          />
+        </figure>
+
+        <figure class="ticket-ui-showcase__item">
+          <figcaption class="ticket-ui-showcase__caption">03 — Ticket Detail: Email Communication (In Progress)</figcaption>
+          <img
+            class="ticket-ui-showcase__img"
+            src="../assets/images/ticket-management/ui-02-ticket-email-progress.png"
+            alt="Ticket detail view showing email thread in progress with customer attachment and reply composer"
+            loading="lazy"
+          />
+        </figure>
+
+        <figure class="ticket-ui-showcase__item">
+          <figcaption class="ticket-ui-showcase__caption">04 — Ticket Detail: Email Communication (Resolved & Closed)</figcaption>
+          <img
+            class="ticket-ui-showcase__img"
+            src="../assets/images/ticket-management/ui-05-ticket-email-closed.png"
+            alt="Completed email thread for a closed account access ticket"
+            loading="lazy"
+          />
+        </figure>
+
+        <figure class="ticket-ui-showcase__item">
+          <figcaption class="ticket-ui-showcase__caption">05 — Ticket Detail: Live Chat Thread & Related Tickets</figcaption>
+          <img
+            class="ticket-ui-showcase__img"
+            src="../assets/images/ticket-management/ui-04-ticket-live-chat.png"
+            alt="Ticket detail view with Live Chat conversation and Related Tickets panel"
+            loading="lazy"
+          />
+        </figure>
+
+        <figure class="ticket-ui-showcase__item">
+          <figcaption class="ticket-ui-showcase__caption">06 — Ticket Detail: Call Recordings & Transcripts</figcaption>
+          <img
+            class="ticket-ui-showcase__img"
+            src="../assets/images/ticket-management/ui-06-ticket-call-transcripts.png"
+            alt="Ticket detail view displaying call audio players and expandable call transcripts"
+            loading="lazy"
+          />
+        </figure>
+
+        <figure class="ticket-ui-showcase__item">
+          <figcaption class="ticket-ui-showcase__caption">07 — Ticket Detail: Activity Log</figcaption>
+          <img
+            class="ticket-ui-showcase__img"
+            src="../assets/images/ticket-management/ui-07-ticket-activity-log.png"
+            alt="Ticket detail Activity Log tab grouped by Today and Yesterday"
+            loading="lazy"
+          />
+        </figure>
+
+        <figure class="ticket-ui-showcase__item">
+          <figcaption class="ticket-ui-showcase__caption">08 — Ticket Detail: Attachments</figcaption>
+          <img
+            class="ticket-ui-showcase__img"
+            src="../assets/images/ticket-management/ui-08-ticket-attachments.png"
+            alt="Ticket detail Attachment tab showing uploaded screenshots and transaction files"
+            loading="lazy"
+          />
+        </figure>
+
+        <figure class="ticket-ui-showcase__item">
+          <figcaption class="ticket-ui-showcase__caption">09 — Analytics, CSAT & Anomaly Detection</figcaption>
+          <img
+            class="ticket-ui-showcase__img"
+            src="../assets/images/ticket-management/ui-09-analytics.png"
+            alt="Respondly Analytics screen with Performance Overview, Ticket Category Trend, CSAT, Daily Summary, and Anomaly Trends"
+            loading="lazy"
+          />
+        </figure>
+
+        <figure class="ticket-ui-showcase__item">
+          <figcaption class="ticket-ui-showcase__caption">10 — Updated Dashboard: Escalated Tickets & Team Members</figcaption>
+          <img
+            class="ticket-ui-showcase__img"
+            src="../assets/images/ticket-management/ui-10-dashboard-team-escalated.png"
+            alt="Updated Respondly Dashboard featuring Escalated Tickets table and Team Members overview"
+            loading="lazy"
+          />
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- GSAP & Plugins -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollToPlugin.min.js" defer></script>
+  <script src="../js/animations/gsap-config.js" defer></script>
+  <script src="../js/animations/scroll-animations.js" defer></script>
+  <script src="../js/animations/letter-stagger.js" defer></script>
+  <script src="../js/animations/button-arrow.js" defer></script>
+  <script src="../js/components/navigation.js" defer></script>
+  <script src="../js/components/HeroPixelGrid.js" defer></script>
+  <script src="../js/main.js" defer></script>
+</body>
+</html>

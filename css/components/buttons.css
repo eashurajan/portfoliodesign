@@ -16,7 +16,7 @@
 }
 
 .btn:hover {
-  transform: translateY(-1px);
+  /* transform: translateY(-1px); */
   opacity: 0.92;
 }
 
@@ -57,4 +57,5 @@
   width: 20px;
   height: 20px;
   flex-shrink: 0;
+  overflow: visible;
 }

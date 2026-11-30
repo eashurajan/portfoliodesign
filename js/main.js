@@ -8,6 +8,8 @@ document.addEventListener('DOMContentLoaded', () => {
   if (typeof window.initImageSequences === 'function') window.initImageSequences();
   if (typeof window.initFinalShowcase === 'function') window.initFinalShowcase();
   if (typeof window.initScrollAnimations === 'function') window.initScrollAnimations(gsapEnabled);
+  if (gsapEnabled && typeof window.initLetterStagger === 'function') window.initLetterStagger();
+  if (gsapEnabled && typeof window.initButtonArrowHover === 'function') window.initButtonArrowHover();
 
   const heroPattern = document.querySelector('.hero__pattern');
   if (heroPattern && typeof window.HeroPixelGrid === 'function') {
