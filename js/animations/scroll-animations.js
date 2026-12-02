@@ -18,7 +18,7 @@ window.initScrollAnimations = function initScrollAnimations(gsapEnabled) {
   }
 
   // Smooth scroll for anchor links (handles fixed footer #contact by scrolling to page bottom)
-  document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+  document.querySelectorAll('a[href^="#"]:not([data-cal-trigger])').forEach((anchor) => {
     anchor.addEventListener('click', (e) => {
       const targetId = anchor.getAttribute('href');
       if (!targetId || targetId === '#') return;

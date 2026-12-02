@@ -1,6 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
   const gsapEnabled = typeof window.initGSAP === 'function' ? window.initGSAP() : false;
   if (typeof window.initNavigation === 'function') window.initNavigation();
+  if (typeof window.initCalModal === 'function') window.initCalModal();
   if (typeof window.initServicesHover === 'function') window.initServicesHover(gsapEnabled);
   if (typeof window.initExperienceDial === 'function') window.initExperienceDial();
   if (typeof window.initBeforeAfterSliders === 'function') window.initBeforeAfterSliders();
