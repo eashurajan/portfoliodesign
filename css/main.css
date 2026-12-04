@@ -276,11 +276,18 @@ ol {
   gap: 32px;
 }
 
+.work-card__header {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
 .work-card__eyebrow {
   font-size: var(--fs-eyebrow);
   font-weight: 500;
   line-height: normal;
-  color: var(--color-text-eyebrow);
+  color: var(--color-text-secondary);
 }
 
 .work-card__text-group {
@@ -1122,6 +1129,25 @@ ol {
   height: auto;
   opacity: 1;
   margin-top: 16px;
+}
+
+.services__sublist {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  list-style: none;
+  padding-left: 0;
+}
+
+.services__sublist li {
+  position: relative;
+  padding-left: 14px;
+}
+
+.services__sublist li::before {
+  content: '-';
+  position: absolute;
+  left: 0;
 }
 
 .services__item-line {
